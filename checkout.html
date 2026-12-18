@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Checkout | LUMIÈRE FRAGRANCES</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="top-bar">A little luxury, delivered to your door ✦ Discover your next signature scent</div>
+
+  <div class="header">
+    <a class="logo" href="index.html">
+      <img src="images/lotus.svg" alt="Lumière logo">
+      <h2>LUMIÈRE</h2>
+      <small>FRAGRANCES</small>
+    </a>
+    <ul class="nav">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="products.html">Shop</a></li>
+      <li><a href="index.html#offers">Offers</a></li>
+      <li><a href="wishlist.html">Wishlist ♡</a></li>
+      <li><a href="cart.html">Cart</a></li>
+      <li id="userArea"><a href="signin.html">Sign In</a></li>
+    </ul>
+  </div>
+
+  <div class="section">
+    <p class="small-title">ALMOST YOURS</p>
+    <h2>Checkout</h2>
+
+    <div id="emptyMessage" style="display:none">
+      <h3>Your cart is empty.</h3>
+      <a href="products.html" class="btn">Go shopping</a>
+    </div>
+
+    <form id="checkoutForm" class="form-box" onsubmit="placeOrder(); return false;">
+      <label for="name">Full name</label><br>
+      <input type="text" id="name" required>
+
+      <label for="email">Email address</label><br>
+      <input type="email" id="email" required>
+
+      <label for="phone">Phone number</label><br>
+      <input type="tel" id="phone" placeholder="01012345678" required>
+
+      <label for="address">Address</label><br>
+      <input type="text" id="address" required>
+
+      <label for="payment">Payment method</label><br>
+      <select id="payment">
+        <option value="Cash on delivery">Cash on Delivery</option>
+        <option value="Online payment (demo)">Online Payment (Demo)</option>
+      </select>
+
+      <div id="checkoutTotal"></div>
+      <p class="message" id="message"></p>
+      <button type="submit" class="btn">Place order</button>
+    </form>
+  </div>
+
+  <div class="footer">
+    <img src="images/lotus.svg" alt="Lumière logo" width="45">
+    <h3>LUMIÈRE FRAGRANCES</h3>
+    <p class="tagline">More than a scent... a feeling.</p>
+    <p>
+      <a href="index.html">Home</a>
+      <a href="products.html">Shop</a>
+      <a href="index.html#offers">Offers</a>
+      <a href="wishlist.html">Wishlist</a>
+      <a href="cart.html">Cart</a>
+      <a href="signin.html">Sign In</a>
+    </p>
+    <small>© 2026 Lumière Fragrances. University project.</small>
+  </div>
+
+  <script src="js/data.js"></script>
+  <script src="js/script.js"></script>
+  <script src="js/checkout.js"></script>
+</body>
+</html>

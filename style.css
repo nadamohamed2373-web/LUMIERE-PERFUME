@@ -1,0 +1,357 @@
+/* LUMIERE FRAGRANCES - one simple stylesheet for all pages */
+/* Colors: cream #f6ecda | gold #a47a3c | dark brown #2b2118 */
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #fffaf2;
+  color: #2b2118;
+  margin: 0;
+}
+
+h1, h2, h3 {
+  font-family: "Playfair Display", serif;
+  font-weight: normal;
+}
+
+a {
+  color: #2b2118;
+  text-decoration: none;
+}
+
+/* ---------- Top bar + Navbar ---------- */
+.top-bar {
+  background-color: #2b2118;
+  color: white;
+  text-align: center;
+  padding: 8px;
+  font-size: 12px;
+}
+
+.header {
+  text-align: center;
+  padding: 15px 20px;
+  border-bottom: 1px solid #eadfcc;
+}
+
+.logo {
+  display: inline-block;
+  text-align: center;
+}
+
+.logo img {
+  width: 55px;
+}
+
+.logo h2 {
+  margin: 0;
+  font-size: 28px;
+  letter-spacing: 3px;
+}
+
+.logo small {
+  font-size: 10px;
+  letter-spacing: 5px;
+}
+
+.nav {
+  list-style: none;
+  padding: 0;
+  margin: 12px 0 0;
+}
+
+.nav li {
+  display: inline-block;
+  margin: 0 12px;
+  font-size: 13px;
+  text-transform: uppercase;
+}
+
+.nav a:hover {
+  color: #a47a3c;
+}
+
+/* ---------- Hero ---------- */
+.hero img {
+  width: 100%;
+  display: block;
+}
+
+.hero-buttons {
+  background-color: #f6ecda;
+  text-align: center;
+  padding: 20px;
+}
+
+/* ---------- Buttons ---------- */
+.btn {
+  display: inline-block;
+  background-color: #a47a3c;
+  color: white;
+  padding: 10px 22px;
+  margin: 5px;
+  border: none;
+  border-radius: 6px;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.btn:hover {
+  background-color: #2b2118;
+}
+
+.btn-outline {
+  background-color: transparent;
+  color: #2b2118;
+  border: 1px solid #a47a3c;
+}
+
+/* ---------- Sections ---------- */
+.section {
+  padding: 50px 5%;
+  text-align: center;
+}
+
+.section h2 {
+  font-size: 38px;
+  margin: 5px 0 25px;
+}
+
+.small-title {
+  color: #a47a3c;
+  font-size: 12px;
+  letter-spacing: 3px;
+  margin: 0;
+}
+
+.cream {
+  background-color: #f6ecda;
+}
+
+.benefits {
+  text-align: center;
+  padding: 20px;
+  border-bottom: 1px solid #eadfcc;
+  font-size: 14px;
+}
+
+.benefits span {
+  display: inline-block;
+  margin: 5px 25px;
+}
+
+/* ---------- Cards (collections, products, offers) ---------- */
+.card {
+  display: inline-block;
+  vertical-align: top;
+  width: 250px;
+  margin: 12px;
+  padding: 12px;
+  background-color: white;
+  border: 1px solid #eadfcc;
+  border-radius: 12px;
+  box-shadow: 5px 5px 15px 0px rgba(0, 0, 0, 0.15);
+  text-align: center;
+}
+
+.card img {
+  width: 100%;
+  height: 230px;
+  border-radius: 8px;
+}
+
+.card h3 {
+  font-size: 22px;
+  margin: 10px 0 5px;
+}
+
+.card p {
+  font-size: 13px;
+  color: #7a6d5c;
+  margin: 4px 0;
+}
+
+.price {
+  color: #a47a3c;
+  font-weight: bold;
+  font-size: 16px;
+}
+
+.old-price {
+  color: #999999;
+  text-decoration: line-through;
+}
+
+.badge {
+  display: inline-block;
+  background-color: #a47a3c;
+  color: white;
+  padding: 4px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+}
+
+.heart {
+  background-color: white;
+  border: 1px solid #eadfcc;
+  border-radius: 50%;
+  width: 34px;
+  height: 34px;
+  font-size: 18px;
+  cursor: pointer;
+}
+
+/* ---------- Offers ---------- */
+.offer-banner {
+  background-color: #2b2118;
+  color: white;
+  padding: 35px 20px;
+  margin: 0 0 25px;
+  border-radius: 12px;
+}
+
+.offer-banner h3 {
+  font-size: 32px;
+  color: #e6c88f;
+  margin: 0 0 8px;
+}
+
+.offer-banner p {
+  margin: 0;
+}
+
+/* ---------- Story + Newsletter ---------- */
+.story {
+  background-color: #f6ecda;
+  padding: 50px 10%;
+  text-align: center;
+}
+
+.story h2 {
+  font-size: 36px;
+}
+
+.story p {
+  line-height: 1.8;
+  color: #6e675d;
+}
+
+/* ---------- Forms (sign in, sign up, checkout, search) ---------- */
+.form-box {
+  width: 380px;
+  max-width: 85%;
+  margin: 40px auto;
+  padding: 25px;
+  background-color: white;
+  border: 1px solid #eadfcc;
+  border-radius: 12px;
+  box-shadow: 5px 5px 15px 0px rgba(0, 0, 0, 0.15);
+  text-align: left;
+}
+
+.form-box h1 {
+  text-align: center;
+  margin-top: 0;
+}
+
+label {
+  font-size: 13px;
+}
+
+input, select {
+  width: 95%;
+  padding: 10px;
+  margin: 5px 0 14px;
+  border: 1px solid #cccccc;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+input[type="checkbox"] {
+  width: auto;
+}
+
+.message {
+  color: #b03a3a;
+  font-size: 13px;
+  min-height: 18px;
+}
+
+.success {
+  color: #3d7a3d;
+}
+
+/* ---------- Shop filters ---------- */
+.filters input, .filters select {
+  width: auto;
+  margin: 5px;
+}
+
+/* ---------- Product details ---------- */
+.details {
+  padding: 40px 5%;
+  text-align: center;
+}
+
+.details-img {
+  display: inline-block;
+  vertical-align: top;
+  width: 340px;
+  max-width: 90%;
+}
+
+.details-img img {
+  width: 100%;
+  border-radius: 12px;
+}
+
+.details-info {
+  display: inline-block;
+  vertical-align: top;
+  width: 340px;
+  max-width: 90%;
+  margin-left: 30px;
+  text-align: left;
+}
+
+.details-info input {
+  width: 70px;
+}
+
+/* ---------- Tables (cart) ---------- */
+table {
+  margin: 0 auto 20px;
+  border-collapse: collapse;
+  background-color: white;
+}
+
+th, td {
+  border: 1px solid #eadfcc;
+  padding: 10px 18px;
+}
+
+th {
+  background-color: #f6ecda;
+}
+
+/* ---------- Footer ---------- */
+.footer {
+  background-color: #2b2118;
+  color: #f8efe2;
+  text-align: center;
+  padding: 35px 20px 20px;
+}
+
+.footer a {
+  color: #e7d8c5;
+  margin: 0 10px;
+  font-size: 13px;
+}
+
+.footer .tagline {
+  font-style: italic;
+  color: #d8c4a8;
+}
+
+.footer small {
+  color: #c5b4a1;
+}

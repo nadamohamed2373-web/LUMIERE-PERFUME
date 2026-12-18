@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LUMIÈRE FRAGRANCES | More than a scent... a feeling</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="top-bar">A little luxury, delivered to your door ✦ Discover your next signature scent</div>
+
+  <div class="header">
+    <a class="logo" href="index.html">
+      <img src="images/lotus.svg" alt="Lumière logo">
+      <h2>LUMIÈRE</h2>
+      <small>FRAGRANCES</small>
+    </a>
+    <ul class="nav">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="products.html">Shop</a></li>
+      <li><a href="index.html#offers">Offers</a></li>
+      <li><a href="wishlist.html">Wishlist ♡</a></li>
+      <li><a href="cart.html">Cart</a></li>
+      <li id="userArea"><a href="signin.html">Sign In</a></li>
+    </ul>
+  </div>
+
+  <div class="hero" id="home">
+    <img src="images/lumiere-hero.jpg" alt="LUMIÈRE Fragrances - More than a scent... a feeling">
+    <div class="hero-buttons">
+      <a class="btn" href="products.html">Shop now</a>
+      <a class="btn btn-outline" href="#offers">See offers</a>
+    </div>
+  </div>
+
+  <div class="benefits">
+    <span>✧ Curated fragrances</span>
+    <span>◇ For him &amp; her</span>
+    <span>✦ A beautiful gift</span>
+    <span>♡ Easy online shopping</span>
+  </div>
+
+  <div class="section" id="collections">
+    <p class="small-title">FIND YOUR SIGNATURE</p>
+    <h2>Explore our collections</h2>
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1615634260167-c8cdede054de?auto=format&fit=crop&w=700&q=80" alt="Men">
+      <h3>Men's Fragrances</h3>
+      <a class="btn" href="products.html?cat=men">Explore</a>
+    </div>
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1541643600914-78b084683601?auto=format&fit=crop&w=700&q=80" alt="Women">
+      <h3>Women's Fragrances</h3>
+      <a class="btn" href="products.html?cat=women">Explore</a>
+    </div>
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1592945403244-b3fbafd7f539?auto=format&fit=crop&w=700&q=80" alt="Unisex">
+      <h3>Unisex Fragrances</h3>
+      <a class="btn" href="products.html?cat=unisex">Explore</a>
+    </div>
+  </div>
+
+  <div class="section cream" id="bestsellers">
+    <p class="small-title">THE COMMUNITY FAVOURITES</p>
+    <h2>Our best sellers</h2>
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1541643600914-78b084683601?auto=format&fit=crop&w=700&q=80" alt="Golden Bloom">
+        <h3>Golden Bloom</h3>
+        <p>Floral · Vanilla · Amber</p>
+        <p class="price">EGP 1,250</p>
+        <a class="btn" href="product.html?id=0">View details</a>
+        <button class="heart" id="heart0" onclick="clickHeart(0)">♡</button>
+      </div>
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1594035910387-fea47794261f?auto=format&fit=crop&w=700&q=80" alt="Midnight Oud">
+        <h3>Midnight Oud</h3>
+        <p>Oud · Woody · Spicy</p>
+        <p class="price">EGP 1,450</p>
+        <a class="btn" href="product.html?id=1">View details</a>
+        <button class="heart" id="heart1" onclick="clickHeart(1)">♡</button>
+      </div>
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1592945403244-b3fbafd7f539?auto=format&fit=crop&w=700&q=80" alt="Soft Aura">
+        <h3>Soft Aura</h3>
+        <p>Musk · Citrus · Clean</p>
+        <p class="price">EGP 1,100</p>
+        <a class="btn" href="product.html?id=2">View details</a>
+        <button class="heart" id="heart2" onclick="clickHeart(2)">♡</button>
+      </div>
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1615634260167-c8cdede054de?auto=format&fit=crop&w=700&q=80" alt="Amber Night">
+        <h3>Amber Night</h3>
+        <p>Amber · Leather · Woods</p>
+        <p class="price">EGP 1,350</p>
+        <a class="btn" href="product.html?id=3">View details</a>
+        <button class="heart" id="heart3" onclick="clickHeart(3)">♡</button>
+      </div>
+  </div>
+
+  <div class="section" id="offers">
+    <p class="small-title">SPECIAL OFFERS</p>
+    <h2>Limited-time offers</h2>
+    <div class="offer-banner">
+      <h3>20% off your first order</h3>
+      <p>Use code <b>LUMIERE20</b> at checkout</p>
+    </div>
+      <div class="card">
+        <span class="badge">-20%</span>
+        <img src="https://images.unsplash.com/photo-1541643600914-78b084683601?auto=format&fit=crop&w=700&q=80" alt="Golden Bloom">
+        <h3>Golden Bloom</h3>
+        <p><span class="old-price">EGP 1,250</span> <span class="price">EGP 1,000</span></p>
+        <a class="btn" href="product.html?id=0">View details</a>
+      </div>
+      <div class="card">
+        <span class="badge">-10%</span>
+        <img src="https://images.unsplash.com/photo-1594035910387-fea47794261f?auto=format&fit=crop&w=700&q=80" alt="Midnight Oud">
+        <h3>Midnight Oud</h3>
+        <p><span class="old-price">EGP 1,450</span> <span class="price">EGP 1,305</span></p>
+        <a class="btn" href="product.html?id=1">View details</a>
+      </div>
+      <div class="card">
+        <span class="badge">-15%</span>
+        <img src="https://images.unsplash.com/photo-1592945403244-b3fbafd7f539?auto=format&fit=crop&w=700&q=80" alt="Soft Aura">
+        <h3>Soft Aura</h3>
+        <p><span class="old-price">EGP 1,100</span> <span class="price">EGP 935</span></p>
+        <a class="btn" href="product.html?id=2">View details</a>
+      </div>
+  </div>
+
+  <div class="story" id="about">
+    <p class="small-title">THE LUMIÈRE EXPERIENCE</p>
+    <h2>A fragrance is your invisible signature</h2>
+    <p>At Lumière, we believe the right fragrance can capture a memory, express a mood, and make an ordinary moment unforgettable.</p>
+    <a class="btn" href="products.html">Find your fragrance</a>
+  </div>
+
+  <div class="section">
+    <p class="small-title">A LITTLE NOTE FROM US</p>
+    <h2>Stay in the know</h2>
+    <input type="email" id="newsEmail" placeholder="Enter your email" style="width:250px">
+    <button class="btn" onclick="subscribe()">Subscribe</button>
+    <p class="message" id="newsMessage"></p>
+  </div>
+
+  <div class="footer">
+    <img src="images/lotus.svg" alt="Lumière logo" width="45">
+    <h3>LUMIÈRE FRAGRANCES</h3>
+    <p class="tagline">More than a scent... a feeling.</p>
+    <p>
+      <a href="index.html">Home</a>
+      <a href="products.html">Shop</a>
+      <a href="index.html#offers">Offers</a>
+      <a href="wishlist.html">Wishlist</a>
+      <a href="cart.html">Cart</a>
+      <a href="signin.html">Sign In</a>
+    </p>
+    <small>© 2026 Lumière Fragrances. University project.</small>
+  </div>
+
+  <script src="js/data.js"></script>
+  <script src="js/script.js"></script>
+  <script src="js/home.js"></script>
+</body>
+</html>

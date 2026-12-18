@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shopping Cart | LUMIÈRE FRAGRANCES</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="top-bar">A little luxury, delivered to your door ✦ Discover your next signature scent</div>
+
+  <div class="header">
+    <a class="logo" href="index.html">
+      <img src="images/lotus.svg" alt="Lumière logo">
+      <h2>LUMIÈRE</h2>
+      <small>FRAGRANCES</small>
+    </a>
+    <ul class="nav">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="products.html">Shop</a></li>
+      <li><a href="index.html#offers">Offers</a></li>
+      <li><a href="wishlist.html">Wishlist ♡</a></li>
+      <li><a href="cart.html">Cart</a></li>
+      <li id="userArea"><a href="signin.html">Sign In</a></li>
+    </ul>
+  </div>
+
+  <div class="section">
+    <p class="small-title">YOUR SELECTION</p>
+    <h2>Shopping Cart</h2>
+
+    <div id="cartItems"></div>
+    <div id="cartSummary"></div>
+
+    <div id="promoBox">
+      <input type="text" id="promoCode" placeholder="Promo code" style="width:150px">
+      <button class="btn btn-outline" onclick="applyPromo()">Apply</button>
+      <p class="message" id="promoMessage"></p>
+    </div>
+
+    <div class="cart-actions">
+      <a href="products.html" class="btn btn-outline">Continue shopping</a>
+      <a href="checkout.html" class="btn" id="checkoutBtn">Checkout</a>
+    </div>
+  </div>
+
+  <div class="footer">
+    <img src="images/lotus.svg" alt="Lumière logo" width="45">
+    <h3>LUMIÈRE FRAGRANCES</h3>
+    <p class="tagline">More than a scent... a feeling.</p>
+    <p>
+      <a href="index.html">Home</a>
+      <a href="products.html">Shop</a>
+      <a href="index.html#offers">Offers</a>
+      <a href="wishlist.html">Wishlist</a>
+      <a href="cart.html">Cart</a>
+      <a href="signin.html">Sign In</a>
+    </p>
+    <small>© 2026 Lumière Fragrances. University project.</small>
+  </div>
+
+  <script src="js/data.js"></script>
+  <script src="js/script.js"></script>
+  <script src="js/cart.js"></script>
+</body>
+</html>

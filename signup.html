@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sign Up | LUMIÈRE FRAGRANCES</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="top-bar">A little luxury, delivered to your door ✦ Discover your next signature scent</div>
+
+  <div class="header">
+    <a class="logo" href="index.html">
+      <img src="images/lotus.svg" alt="Lumière logo">
+      <h2>LUMIÈRE</h2>
+      <small>FRAGRANCES</small>
+    </a>
+    <ul class="nav">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="products.html">Shop</a></li>
+      <li><a href="index.html#offers">Offers</a></li>
+      <li><a href="wishlist.html">Wishlist ♡</a></li>
+      <li><a href="cart.html">Cart</a></li>
+      <li id="userArea"><a href="signin.html">Sign In</a></li>
+    </ul>
+  </div>
+
+  <div class="form-box">
+    <h1>Create account</h1>
+    <form onsubmit="signUp(); return false;">
+      <label for="fullName">Full name</label><br>
+      <input type="text" id="fullName" placeholder="Your full name">
+
+      <label for="email">Email address</label><br>
+      <input type="email" id="email" placeholder="name@example.com">
+
+      <label for="phone">Phone number</label><br>
+      <input type="text" id="phone" placeholder="01012345678">
+
+      <label for="password">Password</label><br>
+      <input type="password" id="password" placeholder="At least 8 characters">
+
+      <label for="confirmPassword">Confirm password</label><br>
+      <input type="password" id="confirmPassword" placeholder="Re-enter your password">
+
+      <label><input type="checkbox" id="terms"> I agree to the terms</label>
+      <p class="message" id="message"></p>
+
+      <button type="submit" class="btn">Create account</button>
+    </form>
+    <p>Already have an account? <a href="signin.html"><b>Sign in</b></a></p>
+  </div>
+
+  <div class="footer">
+    <img src="images/lotus.svg" alt="Lumière logo" width="45">
+    <h3>LUMIÈRE FRAGRANCES</h3>
+    <p class="tagline">More than a scent... a feeling.</p>
+    <p>
+      <a href="index.html">Home</a>
+      <a href="products.html">Shop</a>
+      <a href="index.html#offers">Offers</a>
+      <a href="wishlist.html">Wishlist</a>
+      <a href="cart.html">Cart</a>
+      <a href="signin.html">Sign In</a>
+    </p>
+    <small>© 2026 Lumière Fragrances. University project.</small>
+  </div>
+
+  <script src="js/script.js"></script>
+  <script src="js/auth.js"></script>
+</body>
+</html>
